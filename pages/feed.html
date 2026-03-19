@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feed | Mini Social Media</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="feed.html">Mini Social</a>
+        <nav class="topnav">
+          <a href="feed.html">Feed</a>
+          <a href="profile.html">My Profile</a>
+          <button id="logout-btn" class="btn small">Logout</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2>Create Post</h2>
+        <form id="post-form" class="form-stack">
+          <textarea id="post-content" rows="3" maxlength="280" required placeholder="What's happening?"></textarea>
+          <button type="submit" class="btn primary">Post</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Recent Posts</h2>
+        <div id="posts-list" class="list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="../assets/js/pages/feed.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile | Mini Social Media</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="feed.html">Mini Social</a>
+        <nav class="topnav">
+          <a href="feed.html">Feed</a>
+          <a href="profile.html">My Profile</a>
+          <button id="logout-btn" class="btn small">Logout</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="profile-card" class="panel"></section>
+      <section class="panel">
+        <h2>My Posts</h2>
+        <div id="user-posts" class="list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="../assets/js/pages/profile.js"></script>
+  </body>
+  </html>
